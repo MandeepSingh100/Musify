@@ -1,0 +1,640 @@
+:root {
+    --a: 0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    overflow: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #333;
+    /* Dark color for the thumb */
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: #222;
+    /* Dark color for the track */
+}
+
+
+
+.container {
+    display: flex;
+    height: 100vh;
+    margin-top: 13px;
+}
+
+.left-section {
+    background-color: black;
+    width: 25%;
+    margin: 12px;
+    height: 100vh;
+}
+
+.left-top {
+    width: 100%;
+    height: 20vh;
+    background-color: rgb(20, 18, 18);
+    border-radius: 3px;
+}
+
+.close {
+    display: none;
+}
+
+.left-bottom {
+    width: 100%;
+    height: 76vh;
+    background-color: rgb(20, 18, 18);
+    margin-top: 5px;
+    border-radius: 3px;
+}
+
+.left-bottom h4 {
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.library img {
+    width: 50px;
+}
+
+.library {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    padding: 20px 40px;
+    padding-top: 10px;
+}
+
+.footer {
+    position: relative;
+    top: -20px;
+    font-size: 12px;
+    display: flex;
+    gap: 6px;
+    justify-content: center;
+}
+
+.footer a {
+    color: rgb(63, 61, 61);
+}
+
+.right-section {
+    background-color: #141212;
+    width: 80%;
+    margin: 12px 0;
+    border-radius: 3px;
+}
+
+.musify-logo img {
+    border-radius: 20px;
+    width: 40px;
+    height: 40px;
+}
+
+.musify-logo {
+    display: flex;
+    gap: 6px;
+    flex-direction: row;
+    align-items: center;
+    padding: 9px 15px;
+    /* margin-top: -20px; */
+}
+
+.musify-logo h2 {
+    font-size: 30px;
+}
+
+.search,
+.home img {
+    width: 25px;
+    height: 25px;
+}
+
+.search img:hover,
+.home img:hover {
+    background-color: rgb(43, 40, 40);
+    border-radius: 5px;
+}
+
+.home,
+.search {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.home h4 {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.search h4:hover,
+.home h4:hover {
+    text-decoration: underline;
+}
+
+.search h4 {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.humburger {
+    display: none;
+}
+
+.humburgerContainer {
+    display: flex;
+    flex-direction: row;
+}
+
+.nav {
+    display: flex;
+    background-color: rgb(63, 61, 61);
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav img {
+    margin: 0px 18px;
+    cursor: pointer;
+}
+
+.login-button {
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 15px 23px;
+    font-size: 17px;
+    margin: 7px 15px;
+    margin-left: 30px;
+    border-radius: 28px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.login-button:hover {
+    background-color: rgb(231, 230, 230);
+    color: rgb(34, 34, 34);
+}
+
+.signup-button {
+    border: none;
+    background-color: rgb(63, 61, 61);
+    color: whitesmoke;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.signup-button:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.musify-img img {
+    width: 140px;
+    height: 50px;
+    margin-top: 2px;
+}
+
+.musify-img {
+    margin-top: -20px;
+    padding: 40px 30px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.musify-img h2 {
+    font-family: 'Montserrat', 'Google Sans', 'Arial', sans-serif;
+    /* closest match */
+    font-weight: 700;
+    font-size: 43px;
+    color: #ffffff;
+    background-color: #141212;
+    letter-spacing: 0px;
+}
+
+/* .card-container {
+    width: 220px;
+    height: 300px;
+    display: flex;
+    flex-direction: row;
+    margin-left: 50px;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+} */
+
+.cardContainer {
+    margin-top: -20px;
+    display: flex;
+    gap: 0px;
+    flex-wrap: wrap;
+    overflow-y: auto;
+    max-height: 60vh;
+    /* border: 2px solid red; */
+}
+
+/* .card-container:hover {
+    background-color: rgb(24, 23, 23);
+} */
+
+/* .card-container img{
+    width: 200px;
+    height: 200px;
+} */
+
+.card-text {
+    display: flex;
+    flex-direction: column;
+    font-size: 15px;
+    padding-left: 10px;
+    gap: 5px;
+}
+
+.card-text h3 {
+    color: rgb(226, 212, 212);
+    font-weight: 700;
+}
+
+.card-text h3:hover {
+    text-decoration: underline;
+}
+
+.card-text p {
+    color: grey;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.card-text p:hover {
+    text-decoration: underline;
+}
+
+
+.card {
+    width: 200px;
+    padding: 10px;
+    border-radius: 5px;
+    position: relative;
+    border: 1px solid rgb(20, 18, 18);
+    margin-bottom: 1px;
+}
+
+.card:hover {
+    background-color: rgb(24, 23, 23);
+    border: 1px solid whitesmoke;
+    cursor: pointer;
+    --a: 1;
+}
+
+.card>* {
+    padding-top: 10px;
+}
+
+.card img {
+    width: 100%;
+    object-fit: contain;
+}
+
+.play {
+    width: 28px;
+    height: 28px;
+    background-color: #1fdf64;
+    border-radius: 50%;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    bottom: 88px;
+    right: 17px;
+    transition: all 1s ease-out;
+    opacity: var(--a);
+}
+
+
+.playbar {
+    background-color: rgb(61, 57, 57);
+    position: absolute;
+    bottom: 14px;
+    width: 73vw;
+    margin-left: 12px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.seekbar {
+    padding: 2px;
+    background-color: rgb(221, 217, 217);
+    position: absolute;
+    bottom: 3px;
+    width: 98%;
+    border-radius: 10px;
+    margin-left: 0px;
+    cursor: pointer;
+}
+
+.circle {
+    width: 10px;
+    height: 10px;
+    background-color: white;
+    border-radius: 5px;
+    position: relative;
+    bottom: -15px;
+    left: -5px;
+    z-index: 1;
+    cursor: pointer;
+}
+
+.play-pause {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    gap: 15px;
+}
+
+.play-pause img {
+    width: 40px;
+    filter: invert(1);
+
+}
+
+#songUl {
+    margin-top: -20px;
+    overflow-y: scroll;
+    height: 380px;
+}
+
+.songLi {
+    font-size: 15px;
+    font-weight: 700;
+    background-color: #141212;
+    list-style: none;
+    padding: 5px;
+    margin: 10px 10px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    border: 1px solid whitesmoke;
+    cursor: pointer;
+
+}
+
+.songLi:hover {
+    border: 2px solid whitesmoke;
+    padding: 4px;
+}
+
+.each-song {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 6px;
+}
+
+.hide {
+    display: none;
+}
+
+.each-song p {
+    color: rgb(196, 194, 194);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.invert {
+    filter: invert(1);
+}
+
+
+.abovebar {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.songinfo {
+    color: rgb(255, 249, 249);
+    padding: 0 15px;
+    width: 300px;
+    overflow: auto;
+    font-size: 15px;
+}
+
+.songtime {
+    width: 125px;
+    color: white;
+    padding: 0 12px;
+    display: flex;
+    font-size: 15px;
+    margin-right: -20px;
+    align-items: center;
+}
+
+.timevol {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.volume {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.range input {
+    width: 100px;
+    height: 5px;
+    cursor: pointer;
+}
+
+.range {
+    display: flex;
+    align-items: center;
+}
+
+
+@media (max-width: 1300px) {
+    .left-section {
+        position: absolute;
+        left: -130%;
+        transition: all .3s;
+        z-index: 1;
+        width: 373px;
+        background-color: black;
+        padding: 0;
+        height: 100vh;
+        position: fixed;
+        top: 0;
+        margin-left: 0px;
+    }
+
+    .circle {
+        z-index: 0;
+    }
+
+
+    .timevol {
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        flex-direction: column;
+        gap: 5px;
+        margin-right: 10px;
+    }
+
+
+    .right-section {
+        width: 100vw;
+    }
+
+    .playbar {
+        width: calc(100vw - 3vw);
+        margin-left: 11px;
+    }
+
+    .close {
+        display: block;
+        position: absolute;
+        right: 31px;
+        top: 25px;
+        width: 29px;
+    }
+
+    .humburger {
+        display: block;
+    }
+
+    .card {
+        width: 30vw;
+    }
+
+    .cardContainer {
+        margin: 0;
+        gap: 30px;
+        justify-content: center;
+    }
+
+    .card-text {
+        display: flex;
+        justify-content: center;
+        font-size: 20px;
+    }
+
+}
+
+@media (max-width: 660px) {
+    .cardContainer {
+        gap: 10px;
+        margin: 0;
+        justify-self: center;
+        margin: 0px 3px;
+    }
+
+    .card {
+        width: 30vw;
+    }
+
+    .card-text {
+        font-size: 17px;
+    }
+}
+
+@media (max-width: 560px) {
+    .play-pause {
+        padding-right: 40px;
+    }
+
+    .playbar {
+        margin-left: 5px;
+    }
+}
+
+@media (max-width: 495px) {
+    .abovebar {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .play-pause {
+        width: 180px;
+        margin-left: 30px;
+    }
+
+    .timevol {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        justify-self: center;
+        align-items: center;
+        margin-bottom: -10px;
+    }
+
+    .songinfo {
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+@media (max-width: 450px) {
+    .humburgerContainer {
+        display: flex;
+        gap: 0px;
+        margin-right: 50px;
+    }
+
+    .login-button {
+        padding: 10px;
+        margin-right: 3px;
+    }
+
+    .gl-buttons img {
+        margin-left: -5px;
+    }
+}
+
+@media (max-width: 360px) {
+    .gl-buttons {
+        display: flex;
+    }
+}
+
+@media (max-width: 355px) {
+    .signup-button {
+        margin-left: -40px;
+    }
+}

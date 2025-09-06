@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Musify - Web Player: Music for everyone</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css" />
+    <link rel="icon" type="images/x-icon"  href="favicon.ico">
+    <script defer src="index.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="left-section">
+            <div class="left-top">
+                <div class="close invert">
+                    <img src="images/close.svg" />
+                </div>
+                <div class="musify-logo">
+                    <div>
+                        <img src="./images/Musify.png" />
+                    </div>
+                    <div>
+                        <h2>Musify</h2>
+                    </div>
+                </div>
+                <div class="home">
+                    <div>
+                        <img src="images/home.svg" />
+                    </div>
+                    <div>
+                        <h4>Home</h4>
+                    </div>
+                </div>
+                <div class="search">
+                    <div>
+                        <img src="images/search.svg" />
+                    </div>
+                    <div>
+                        <h4>Search</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="left-bottom">
+                <div class="library">
+                    <div>
+                        <img src="images/library.svg" />
+                    </div>
+                    <div>
+                        <h4>Your Library</h4>
+                    </div>
+                </div>
+                <div class="songsList">
+                    <ul id="songUl"></ul>
+                </div>
+            </div>
+            <footer class="footer">
+                <a href="#">Legal</a>
+                <a href="#">Privacy Center</a>
+                <a href="#">Cookies</a>
+                <a href="#">About Ads</a>
+                <a href="#">Accessibility</a>
+            </footer>
+        </div>
+        <div class="right-section">
+            <div class="nav">
+                <div class="humburgerContainer">
+                    <div>
+                        <img class=" humburger invert" src="images/humburger.svg" />
+                    </div>
+                    <div class="gl-buttons">
+                        <img src="images/lesser.svg" />
+                        <img src="images/greater.svg" />
+                    </div>
+                </div>
+                <div>
+                    <button class="signup-button">Sign up</button>
+                    <button class="login-button">Log in</button>
+                </div>
+            </div>
+            <div class="musify-img">
+                <img src="images/musify-text-img.png" />
+                <h2>Playlists</h2>
+            </div>
+            <div class="cardContainer">
+            </div>
+            <div class="playbar">
+                <div class="seekbar">
+
+                </div>
+                <div class="abovebar">
+                    <div class="songinfo">
+
+                    </div>
+                    <div class="play-pause">
+                        <img id="previous" src="images/previous.svg" />
+                        <img id="play" src="images/play.svg" />
+                        <img id="next" src="images/next.svg" />
+                    </div>
+                    <div class="timevol">
+                        <div class="songtime">
+
+                        </div>
+                        <div class="volume">
+                            <img class="invert" width="25" src="images/volume.svg" alt="">
+                            <div class="range">
+                                <input class="input-range" type="range" name="volume" id="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="circle"></div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
